@@ -3,50 +3,51 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Trang chủ | LISTENING LAB (Nhóm 06) – Đồ án Kỹ năng mềm 2026–2027</title>
-  <meta name="description" content="Website chính thức của nhóm LISTENING LAB (Nhóm 06) – Đồ án môn Kỹ năng mềm 2026–2027, Trường ĐH Khoa học Tự nhiên ĐHQG-HCM với đề tài Already-Always-Listening.">
+  <title>LISTENING LAB – Nhóm 06</title>
+  <meta name="description" content="LISTENING LAB (Nhóm 06) – Đồ án Kỹ năng mềm 2026–2027 tại Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM với đề tài Already-Always-Listening và phim ngắn Chiến Thần Đọc Vị.">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="assets/logo-dark.png">
+  <link rel="apple-touch-icon" href="assets/logo-dark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles/tokens.css">
-  <link rel="stylesheet" href="styles/base.css">
-  <link rel="stylesheet" href="styles/components.css">
-  <link rel="stylesheet" href="styles/pages.css">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
 </head>
 <body>
   <a class="skip-link visually-hidden" href="#noi-dung-chinh">Bỏ qua đến nội dung chính</a>
 
-  <header class="site-header">
+  <header class="site-header" data-scrolled="false">
     <div class="header-inner">
-      <a class="site-logo" href="index.html">
-        <svg class="site-logo__mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-          <rect width="64" height="64" rx="16" fill="#1E293B"/>
-          <path d="M14 29C14 19.611 22.059 12 32 12C41.941 12 50 19.611 50 29C50 38.389 41.941 46 32 46H23L14.5 52.5L16.5 43.2C14.9 39.2 14 34.3 14 29Z" stroke="#F8F9FA" stroke-width="2.5" stroke-linejoin="round"/>
-          <path d="M18.5 29.5C18.5 22.044 24.544 16 32 16C39.456 16 45.5 22.044 45.5 29.5" stroke="#0D9488" stroke-width="2.75" stroke-linecap="round"/>
-          <rect x="20" y="25" width="9.5" height="13.5" rx="4.75" stroke="#F8F9FA" stroke-width="2.6"/>
-          <path d="M24.75 29.25V34.25" stroke="#F97316" stroke-width="2.2" stroke-linecap="round"/>
-          <path d="M43 26.2C41.8 25.1 39.8 24.8 38.1 25.5C35.8 26.4 34.5 28.9 34.5 32.3C34.5 36.1 36.6 38.5 39.4 38.5C42 38.5 43.8 36.7 43.8 34.2C43.8 31.8 42 30.2 39.5 30.2C37.2 30.2 35.4 31.5 34.7 33.1" stroke="#F97316" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <a class="brand-link" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 1024 1024" fill="none" aria-hidden="true">
+          <path d="M248 8H776C930 8 1016 94 1016 248V776C1016 930 930 1016 776 1016H248C94 1016 8 930 8 776V248C8 94 94 8 248 8Z" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="16"/>
+          <path d="M746 122.5H235A112.5 112.5 0 0 0 122.5 235V645A112.5 112.5 0 0 0 235 757.5H296L256 900L428 757.5H789A112.5 112.5 0 0 0 901.5 645V338" stroke="#0D9488" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M327 514A21 21 0 0 1 306 493C307 355 415 248 560 248C660 248 728 298 738 352C740 364 734 373 722 382C692 406 655 460 618 530L574 560C582 475 628 395 688 348C676 312 618 293 560 293C438 293 350 380 348 493A21 21 0 0 1 327 514Z" fill="#F97316"/>
+          <line x1="460" y1="532" x2="460" y2="604" stroke="#F97316" stroke-width="24" stroke-linecap="round"/>
+          <line x1="506" y1="491" x2="506" y2="645" stroke="#F97316" stroke-width="24" stroke-linecap="round"/>
+          <line x1="552.5" y1="532" x2="552.5" y2="604" stroke="#F97316" stroke-width="24" stroke-linecap="round"/>
+          <ellipse cx="327.5" cy="563" rx="71.25" ry="101.75" stroke="#1E293B" stroke-width="50.5"/>
+          <circle cx="680.5" cy="583" r="86.5" stroke="#1E293B" stroke-width="50.5"/>
         </svg>
-        <span class="site-logo__text">
-          <span class="site-logo__name">LISTENING LAB</span>
-          <span class="site-logo__sub">Nhóm 06 • Kỹ năng mềm</span>
+        <span class="brand-text">
+          <span class="brand-name">Listening Lab</span>
+          <span class="brand-sub">Nhóm 06</span>
         </span>
       </a>
 
       <nav class="site-nav" aria-label="Điều hướng chính">
         <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
             <path d="M4 7h16M4 12h16M4 17h16"/>
           </svg>
-          <span>Danh mục</span>
+          <span>Menu</span>
         </button>
 
         <ul id="site-menu" class="site-menu" popover="auto">
           <li><a href="index.html" aria-current="page">Trang chủ</a></li>
           <li><a href="thanh-vien.html">Thành viên</a></li>
-          <li><a href="hop-dong.html">Hợp đồng &amp; Quy tắc</a></li>
-          <li><a href="nhan-dien.html">Nhận diện</a></li>
+          <li><a href="quy-che.html">Quy chế nhóm</a></li>
+          <li><a href="thuong-hieu.html">Thương hiệu</a></li>
           <li><a href="san-pham.html">Sản phẩm</a></li>
         </ul>
       </nav>
@@ -54,391 +55,387 @@
   </header>
 
   <main id="noi-dung-chinh" tabindex="-1">
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="section-eyebrow section-eyebrow--coral">Đồ án Kỹ năng mềm 2026 – 2027 | Nhóm 06</span>
+    <!-- Hero: Nhiễu -> Tín hiệu -->
+    <section class="hero-signal">
+      <div class="container">
+        <div class="hero-signal-grid">
+          <div class="hero-signal-copy">
+            <h1>Tháo bộ lọc định kiến để nghe trọn câu chuyện</h1>
 
-          <h1>LISTENING LAB – Tháo Bỏ Định Kiến, Lắng Nghe Trọn Vẹn</h1>
+            <p class="hero-signal-lead">
+              Đồ án Kỹ năng mềm 2026–2027 (ĐH KHTN – ĐHQG-HCM) của <strong>Listening Lab · Nhóm 06</strong> và phim ngắn mockumentary 7–10 phút “Chiến Thần Đọc Vị” — <em>“Đọc vị người khác. Quên đọc chính mình.”</em>
+            </p>
 
-          <div class="hero-topic">
-            <p class="hero-topic__main">
-              Đề tài: <span lang="en">“Already-Always-Listening”</span> (Lắng nghe với tâm thế định kiến / Lắng nghe trọn vẹn không phán xét)
-            </p>
-            <p class="hero-topic__sub">
-              <strong>Khẩu hiệu:</strong> <span lang="en">“Listen with an Open Mind, Connect with a Pure Heart”</span><br>
-              <em>“Lắng nghe bằng tâm trí rộng mở, kết nối bằng trái tim chân thành”</em>
-            </p>
+            <div class="filter-demo" data-filter-demo data-filter="biased">
+              <div class="filter-demo__top">
+                <span class="filter-demo__status">
+                  <span class="filter-demo__dot" aria-hidden="true"></span>
+                  <span data-filter-status>Bộ lọc mặc định: Đang suy diễn</span>
+                </span>
+                <button class="filter-switch-btn" type="button" role="switch" aria-checked="false" data-filter-toggle>
+                  Tháo bộ lọc ngay
+                </button>
+              </div>
+              <div class="filter-demo__body">
+                <p class="filter-line filter-line--bias">
+                  Giả định vội: “Đồ án về lắng nghe chắc lại đọc định nghĩa trên slide rồi chèn nhạc cảm động?”
+                </p>
+                <p class="filter-line filter-line--truth">
+                  Tín hiệu thật: Nhóm 06 làm phim hài đen tự giễu về tật đoán trước ý người đối diện ngay tại bàn họp nhóm.
+                </p>
+              </div>
+            </div>
+
+            <div class="btn-row">
+              <a class="btn btn--signal" href="san-pham.html">Xem phim &amp; poster</a>
+              <a class="btn btn--ghost-dark" href="thanh-vien.html">Gặp 6 thành viên</a>
+            </div>
           </div>
 
-          <p>
-            Hành trình 10 tuần của 6 sinh viên Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM (<abbr title="Đại học Khoa học Tự nhiên">HCMUS</abbr>) khám phá rào cản tâm lý vô hình trong giao tiếp và chuyển hóa nó thành sức mạnh hợp tác thực tiễn.
-          </p>
-
-          <div class="btn-group">
-            <a class="btn btn--coral" href="#tong-quan">Khám Phá Dự Án</a>
-            <a class="btn btn--primary" href="thanh-vien.html">Gặp Gỡ 6 Thành Viên</a>
-          </div>
+          <figure class="hero-poster-wrap">
+            <a class="hero-poster-link" href="san-pham.html" aria-label="Xem thông tin phim ngắn Chiến Thần Đọc Vị">
+              <img src="assets/images/poster/poster-ngang.jpg" alt="Poster ngang phim ngắn Chiến Thần Đọc Vị của Nhóm 06" width="1024" height="576" fetchpriority="high">
+            </a>
+            <figcaption class="hero-poster-note">
+              <span>Phim ngắn mockumentary · 7–10 phút · Có phụ đề tiếng Việt</span>
+              <span class="tabular">Hài đen · Sắp ra mắt</span>
+            </figcaption>
+          </figure>
         </div>
 
-        <!-- Minh họa chuyển hóa sóng âm -->
-        <figure class="wave-panel">
-          <div class="wave-panel__top">
-            <span class="wave-panel__status">
-              <span class="wave-panel__dot" aria-hidden="true"></span>
-              <span id="wave-status-text">Sóng âm chuyển hóa: Định kiến → Thấu hiểu</span>
-            </span>
-            <button id="wave-pause-btn" class="btn btn--outline btn--sm" type="button">
-              Tạm dừng chuyển động
-            </button>
+        <dl class="hero-meta-strip">
+          <div class="hero-meta-pair">
+            <dt>Đề tài</dt>
+            <dd lang="en">Already-Always-Listening</dd>
           </div>
-
-          <div class="wave-svg-wrap">
-            <svg id="hero-wave-svg" class="wave-svg" viewBox="0 0 560 280" fill="none" role="img" aria-labelledby="wave-art-title wave-art-desc">
-              <title id="wave-art-title">Minh họa sóng âm chuyển hóa từ định kiến sang lắng nghe trọn vẹn</title>
-              <desc id="wave-art-desc">Phía trái hiển thị các đường sóng rối màu cam tượng trưng cho bộ lọc định kiến; ở giữa là lăng kính lọc âm thanh; phía phải hiển thị các đường sóng hình sin mượt mà màu xanh ngọc tượng trưng cho sự lắng nghe thấu cảm.</desc>
-
-              <!-- Lưới tọa độ nền -->
-              <g stroke="#334155" stroke-width="1" opacity="0.5">
-                <line x1="20" y1="60" x2="540" y2="60"/>
-                <line x1="20" y1="140" x2="540" y2="140" stroke-dasharray="4 4"/>
-                <line x1="20" y1="220" x2="540" y2="220"/>
-                <line x1="280" y1="24" x2="280" y2="256" stroke="#94A3B8" stroke-dasharray="5 5"/>
-              </g>
-
-              <!-- Sóng rối bên trái (Định kiến / Nhiễu) -->
-              <path class="wave-pulse" d="M24 140 L46 78 L66 196 L88 64 L110 212 L134 92 L156 184 L178 74 L202 198 L224 104 L244 166 L264 140" stroke="#FB923C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-              <path class="wave-pulse wave-pulse--slow" d="M24 152 L54 198 L82 94 L106 174 L132 58 L162 204 L190 96 L216 172 L240 112 L264 140" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
-
-              <!-- Bộ lọc trung tâm (Tháo bỏ bộ lọc định kiến) -->
-              <circle cx="280" cy="140" r="34" fill="#0F172A" stroke="#F8F9FA" stroke-width="2.5"/>
-              <circle cx="280" cy="140" r="22" fill="#1E293B" stroke="#2DD4BF" stroke-width="2"/>
-              <path d="M271 140H289M280 131V149" stroke="#FB923C" stroke-width="2.5" stroke-linecap="round" transform="rotate(45 280 140)"/>
-
-              <!-- Sóng hài hòa bên phải (Lắng nghe trọn vẹn) -->
-              <path class="wave-pulse" d="M296 140 C328 74, 360 74, 392 140 C424 206, 456 206, 488 140 C508 98, 524 114, 538 140" stroke="#2DD4BF" stroke-width="3.5" stroke-linecap="round"/>
-              <path class="wave-pulse wave-pulse--slow" d="M296 140 C328 100, 360 100, 392 140 C424 180, 456 180, 488 140 C508 116, 524 126, 538 140" stroke="#F8F9FA" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
-
-              <!-- Nhãn trạng thái trong hình -->
-              <text x="28" y="38" fill="#FDBA74" font-family="'Be Vietnam Pro', sans-serif" font-size="12" font-weight="700">TÂM THẾ ĐỊNH KIẾN</text>
-              <text x="380" y="38" fill="#5EEAD4" font-family="'Be Vietnam Pro', sans-serif" font-size="12" font-weight="700">LẮNG NGHE TRỌN VẸN</text>
-            </svg>
+          <div class="hero-meta-pair">
+            <dt>Slogan</dt>
+            <dd><span lang="en">“Listen with an Open Mind, Connect with a Pure Heart”</span> — Lắng nghe bằng tâm trí rộng mở, kết nối bằng trái tim chân&nbsp;thành</dd>
           </div>
-
-          <figcaption class="wave-legend">
-            <div class="wave-legend__item">
-              <span class="wave-legend__title">1. Nhiễu định kiến</span>
-              <span>Nghe để phán xét và phản bác</span>
-            </div>
-            <div class="wave-legend__item">
-              <span class="wave-legend__title">2. Tháo bỏ bộ lọc</span>
-              <span>Tạm dừng cái tôi, mở tâm trí</span>
-            </div>
-            <div class="wave-legend__item">
-              <span class="wave-legend__title">3. Cộng hưởng</span>
-              <span>Thấu hiểu sâu và hợp tác bền vững</span>
-            </div>
-          </figcaption>
-        </figure>
+          <div class="hero-meta-pair">
+            <dt>Hợp đồng nhóm</dt>
+            <dd class="tabular">17/10/2026</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
-    <!-- Tổng quan đề tài & Sản phẩm -->
-    <section id="tong-quan" class="section section--tint">
+    <!-- Section 1: Đề tài, Sản phẩm & Cơ cấu điểm -->
+    <section id="tong-quan" class="sec">
       <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow section-eyebrow--teal">Tổng quan đồ án</span>
-          <h2>Giải mã “Already-Always-Listening” trong làm việc nhóm</h2>
-          <p class="section-lead">
-            “Already-Always-Listening” mô tả thói quen tâm lý khi ta lắng nghe người khác qua một lăng kính có sẵn câu trả lời (“Tôi biết bạn định nói gì rồi” hoặc “Ý kiến này không khả thi”). Bộ lọc vô hình ấy làm đứt gãy sự kết nối và triệt tiêu sáng tạo tập thể.
+        <div class="sec-head">
+          <h2>Khi cái gật đầu chỉ là lúc chờ đến lượt mình nói</h2>
+          <p>
+            “Already-Always-Listening” xảy ra khi ta nghe người khác nói nhưng trong đầu đã đóng khung sẵn kết luận: “Tôi biết thừa bạn định nói gì rồi” hay “Cách này không chạy đâu”. Bộ lọc ấy khiến cuộc họp trôi qua rất nhanh mà không ai thật sự hiểu nhau.
+          </p>
+          <p>
+            Suốt 10 tuần thực hiện đồ án, Listening Lab không giảng đạo lý về giao tiếp. Nhóm tự dựng bộ phim hài đen 7–10 phút “Chiến Thần Đọc Vị”, kèm bộ poster ngang/dọc và tập hồ sơ ghi lại toàn bộ quá trình quay dựng và tranh luận của 6 thành viên.
           </p>
         </div>
 
-        <blockquote class="core-quote reveal-on-scroll">
-          <span class="core-quote__label">Thông điệp cốt lõi của dự án</span>
-          <p class="core-quote__text">
-            “Muốn hợp tác thành công, trước hết phải học cách tháo bỏ ‘bộ lọc định kiến’ để lắng nghe trọn vẹn và thấu hiểu đối phương.”
-          </p>
+        <blockquote class="editorial-note">
+          <span class="editorial-note__kicker">Ghi chú nguyên tắc nhóm</span>
+          <p>Muốn hợp tác cho trôi, việc khó nhất không phải nói cho hay — mà là tắt bớt thói quen đọc vị người đối diện để nghe hết điều họ đang nói.</p>
         </blockquote>
 
-        <div class="overview-grid">
-          <article class="card reveal-on-scroll">
-            <span class="stat-chip">30% Điểm • 7–10 Phút</span>
-            <h3>Phim ngắn “Mở Lòng Để Lắng Nghe”</h3>
-            <p>
-              Câu chuyện 3 hồi xoay quanh một nhóm sinh viên vượt qua xung đột cái tôi và định kiến cá nhân để biến mâu thuẫn thành động lực sáng tạo, có phụ đề tiếng Việt chuẩn chỉnh.
-            </p>
-          </article>
+        <div class="overview-split">
+          <div class="stack-sm">
+            <h3>Hồ sơ sản phẩm bàn giao</h3>
+            <ul class="deliverables-ledger">
+              <li class="deliverable-row">
+                <span class="deliverable-tag">Phim ngắn · 7–10 phút</span>
+                <div class="deliverable-main">
+                  <h3>Phim ngắn “Chiến Thần Đọc Vị”</h3>
+                  <p>Mockumentary hài đen phản ánh tâm thế nghe với câu trả lời có sẵn, đi kèm phụ đề tiếng Việt hoàn chỉnh.</p>
+                </div>
+              </li>
+              <li class="deliverable-row">
+                <span class="deliverable-tag">Ấn phẩm · 16:9 &amp; 9:16</span>
+                <div class="deliverable-main">
+                  <h3>Poster truyền thông chính thức</h3>
+                  <p>Hai phiên bản khổ ngang và khổ dọc bám sát thông điệp “Đọc vị người khác. Quên đọc chính mình.”</p>
+                </div>
+              </li>
+              <li class="deliverable-row">
+                <span class="deliverable-tag">Lưu trữ · 15 mục</span>
+                <div class="deliverable-main">
+                  <h3>Hồ sơ &amp; Cuốn báo cáo đồ án</h3>
+                  <p>Biên bản họp hàng tuần, báo cáo tiến độ và Cuốn báo cáo cuối kỳ 15 mục tổng hợp minh chứng thực tế.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
 
-          <article class="card reveal-on-scroll">
-            <span class="stat-chip">30% Điểm • 15 Mục chuẩn</span>
-            <h3>Cuốn báo cáo &amp; Hồ sơ 10 tuần</h3>
-            <p>
-              Hệ thống hóa toàn bộ hợp đồng nhóm, biên bản họp hàng tuần, kịch bản phân cảnh, khảo sát phản hồi khán giả và bảng đánh giá chéo minh bạch theo chuẩn môn học.
-            </p>
-          </article>
-
-          <article class="card reveal-on-scroll">
-            <span class="stat-chip">20% Điểm • Đa nền tảng</span>
-            <h3>Poster, Nhận diện &amp; Website Nhóm</h3>
-            <p>
-              Xây dựng bộ nhận diện LISTENING LAB đồng bộ gồm Logo 06, thẻ đeo ê-kíp, Poster truyền thông và Website hồ sơ tổng hợp minh bạch mọi hoạt động nhóm.
-            </p>
-          </article>
-
-          <article class="card reveal-on-scroll">
-            <span class="stat-chip">20% Điểm • Định kỳ 10 tuần</span>
-            <h3>Báo cáo tiến độ &amp; Kỷ luật hợp tác</h3>
-            <p>
-              Duy trì nhịp họp 02 buổi/tuần, lưu trữ 100% minh chứng trên Google Drive và thực hành lắng nghe mở trong từng buổi đọc thoại, quay dựng và phản biện nội bộ.
-            </p>
-          </article>
+          <aside class="weights-ledger" aria-label="Cơ cấu điểm đồ án">
+            <div class="weights-ledger__head">
+              <h3>Cơ cấu điểm đồ án</h3>
+              <span class="text-sm text-muted tabular">2026–2027</span>
+            </div>
+            <ul class="weights-ledger__rows">
+              <li class="weights-ledger__item weights-ledger__item--lead">
+                <div class="weights-ledger__label"><span>Video sản phẩm</span><strong>30%</strong></div>
+                <div class="weights-bar" aria-hidden="true"><span style="inline-size: 30%;"></span></div>
+              </li>
+              <li class="weights-ledger__item weights-ledger__item--lead">
+                <div class="weights-ledger__label"><span>Cuốn báo cáo</span><strong>30%</strong></div>
+                <div class="weights-bar" aria-hidden="true"><span style="inline-size: 30%;"></span></div>
+              </li>
+              <li class="weights-ledger__item">
+                <div class="weights-ledger__label"><span>Báo cáo tiến độ</span><strong>20%</strong></div>
+                <div class="weights-bar" aria-hidden="true"><span style="inline-size: 20%;"></span></div>
+              </li>
+              <li class="weights-ledger__item">
+                <div class="weights-ledger__label"><span>Website</span><strong>10%</strong></div>
+                <div class="weights-bar" aria-hidden="true"><span style="inline-size: 10%;"></span></div>
+              </li>
+              <li class="weights-ledger__item">
+                <div class="weights-ledger__label"><span>Poster</span><strong>10%</strong></div>
+                <div class="weights-bar" aria-hidden="true"><span style="inline-size: 10%;"></span></div>
+              </li>
+            </ul>
+          </aside>
         </div>
       </div>
     </section>
 
-    <!-- Lộ trình 5 giai đoạn (10 tuần) -->
-    <section id="lo-trinh" class="section">
+    <!-- Section 2: Lịch sản xuất 10 tuần (Bảng phân cảnh thay cho 5 thẻ đánh số) -->
+    <section id="lo-trinh" class="sec sec--surface">
       <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Hành trình 10 tuần</span>
-          <h2>Lộ trình 5 giai đoạn thực hiện đồ án</h2>
-          <p class="section-lead">
-            Mỗi cột mốc được phân công rõ ràng cho 6 thành viên, kết hợp giữa kỹ năng chuyên môn kỹ thuật và thực hành lắng nghe không phán xét.
-          </p>
+        <div class="sec-head">
+          <h2>Lịch sản xuất 10 tuần: từ họp mở máy đến ngày nghiệm thu</h2>
+          <p>Không tô hồng tiến độ — mọi mốc từ ký hợp đồng, quay hỏng ngoài hành lang đến khóa sổ báo cáo đều ghi lại theo từng chặng 2 tuần.</p>
         </div>
 
-        <div class="roadmap-grid">
-          <article class="roadmap-card reveal-on-scroll">
-            <span class="roadmap-card__week">Giai đoạn 1 • Tuần 1 – 2</span>
-            <h3>Khởi động &amp; Ký hợp đồng</h3>
-            <p>Họp khởi động ký Hợp đồng nhóm (17/10/2026), thiết lập Google Drive, vẽ sơ đồ tư duy ý tưởng và thực hành phiên lắng nghe mở cho kịch bản v1.</p>
-            <div class="roadmap-card__output">Sản phẩm: Hợp đồng nhóm, Sơ đồ tư duy, Kịch bản v1</div>
-          </article>
+        <ol class="schedule-list">
+          <li class="schedule-row">
+            <span class="schedule-week">Tuần 1–2</span>
+            <h3 class="schedule-title">Khởi động &amp; Ký hợp đồng</h3>
+            <p class="schedule-desc">Họp mở máy, ký hợp đồng thành lập nhóm, chốt đề tài Already-Always-Listening và lập kho Drive chung.</p>
+            <span class="schedule-output">Hợp đồng 17/10/2026</span>
+          </li>
+          <li class="schedule-row">
+            <span class="schedule-week">Tuần 3–4</span>
+            <h3 class="schedule-title">Kịch bản &amp; Bấm máy</h3>
+            <p class="schedule-desc">Hoàn thiện kịch bản phân cảnh, thử micro cài áo, chuẩn bị đạo cụ và quay trực tiếp tại sân trường, hành lang.</p>
+            <span class="schedule-output">Cảnh quay &amp; hậu trường</span>
+          </li>
+          <li class="schedule-row">
+            <span class="schedule-week">Tuần 5–6</span>
+            <h3 class="schedule-title">Hậu kỳ &amp; Khảo sát</h3>
+            <p class="schedule-desc">Dựng phim nhịp mockumentary, chỉnh âm thanh, chèn phụ đề tiếng Việt và thu phản hồi người xem thử.</p>
+            <span class="schedule-output">Bản dựng &amp; góp ý</span>
+          </li>
+          <li class="schedule-row">
+            <span class="schedule-week">Tuần 7–8</span>
+            <h3 class="schedule-title">Báo cáo, Website &amp; Poster</h3>
+            <p class="schedule-desc">Biên tập Cuốn báo cáo 15 mục, xuất hai khổ poster truyền thông và hoàn thiện website dự án.</p>
+            <span class="schedule-output">Poster 16:9 / 9:16 &amp; Web</span>
+          </li>
+          <li class="schedule-row">
+            <span class="schedule-week">Tuần 9–10</span>
+            <h3 class="schedule-title">Tổng duyệt &amp; Nghiệm thu</h3>
+            <p class="schedule-desc">Rà soát toàn bộ sản phẩm, kiểm thử chéo và bàn giao hồ sơ đồ án hoàn chỉnh.</p>
+            <span class="schedule-output">Nghiệm thu đồ án</span>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-          <article class="roadmap-card reveal-on-scroll">
-            <span class="roadmap-card__week">Giai đoạn 2 • Tuần 3 – 4</span>
-            <h3>Kịch bản &amp; Quay phim</h3>
-            <p>Chốt kịch bản phân cảnh v2, tổ chức buổi đọc thoại tập diễn tại thư viện, chuẩn bị đạo cụ và hoàn thành quay thực địa cảnh nội – cảnh ngoại.</p>
-            <div class="roadmap-card__output">Sản phẩm: Kịch bản phân cảnh v2, File quay thô, Ảnh hậu trường</div>
-          </article>
+    <!-- Section 3: Phân công & Credit đoàn phim (Thay cho lưới 6 card đồng dạng) -->
+    <section id="doi-ngu" class="sec">
+      <div class="container">
+        <div class="sec-head sec-head--row">
+          <div class="stack-xs">
+            <h2>Sáu người đứng sau máy quay và bàn dựng</h2>
+            <p>Mỗi thành viên giữ một khâu cụ thể từ điều phối lịch quay, viết thoại đến dựng web — chung cam kết nghe hết ý kiến trước khi phản biện.</p>
+          </div>
+          <a class="btn btn--card" href="thanh-vien.html">Xem danh sách chi tiết</a>
+        </div>
 
-          <article class="roadmap-card reveal-on-scroll">
-            <span class="roadmap-card__week">Giai đoạn 3 • Tuần 5 – 6</span>
-            <h3>Hậu kỳ &amp; Khảo sát</h3>
-            <p>Cắt dựng bản nháp và tổ chức chiếu thử nội bộ, lồng tiếng, xử lý âm thanh, chèn phụ đề tiếng Việt và thu thập khảo sát phản hồi khán giả.</p>
-            <div class="roadmap-card__output">Sản phẩm: Phim ngắn Full HD hoàn chỉnh, Báo cáo khảo sát</div>
-          </article>
+        <div class="credits-grid">
+          <a class="credit-row" href="thanh-vien/tran-minh-dat.html">
+            <span class="credit-badge" aria-hidden="true">MĐ</span>
+            <span class="credit-body">
+              <span class="credit-head">
+                <strong class="credit-name">Trần Minh Đạt</strong>
+                <span class="credit-mssv">MSSV 26127519</span>
+              </span>
+              <span class="credit-role">Nhóm trưởng &amp; Quản lý tiến độ</span>
+              <span class="credit-note">“Một nhóm mạnh bắt đầu từ việc mỗi tiếng nói đều được lắng nghe công bằng.”</span>
+              <span class="credit-action">Mở hồ sơ thành viên →</span>
+            </span>
+          </a>
 
-          <article class="roadmap-card reveal-on-scroll">
-            <span class="roadmap-card__week">Giai đoạn 4 • Tuần 7 – 8</span>
-            <h3>Báo cáo, Website &amp; Poster</h3>
-            <p>Đồng biên tập Cuốn báo cáo cuối kỳ 15 mục, hoàn thiện bộ nhận diện Logo/Thẻ đeo, dựng Website nhóm và thiết kế Poster truyền thông đồ án.</p>
-            <div class="roadmap-card__output">Sản phẩm: Cuốn báo cáo 15 mục, Website nhóm, Poster</div>
-          </article>
+          <a class="credit-row" href="thanh-vien/ngo-hoang-long.html">
+            <span class="credit-badge" aria-hidden="true">HL</span>
+            <span class="credit-body">
+              <span class="credit-head">
+                <strong class="credit-name">Ngô Hoàng Long</strong>
+                <span class="credit-mssv">MSSV 26127264</span>
+              </span>
+              <span class="credit-role">Quản lý Tài nguyên &amp; Biên tập Báo cáo</span>
+              <span class="credit-note">“Mỗi minh chứng được lưu đúng chỗ là một câu chuyện được kể trọn vẹn.”</span>
+              <span class="credit-action">Mở hồ sơ thành viên →</span>
+            </span>
+          </a>
 
-          <article class="roadmap-card reveal-on-scroll">
-            <span class="roadmap-card__week">Giai đoạn 5 • Tuần 9 – 10</span>
-            <h3>Tổng duyệt &amp; Nghiệm thu</h3>
-            <p>Tổng duyệt 5 hạng mục sản phẩm, thực hiện đánh giá chéo (Peer-Assessment) công khai minh bạch và nộp hồ sơ hoàn chỉnh cho Giảng viên.</p>
-            <div class="roadmap-card__output">Sản phẩm: Bảng điểm đánh giá chéo, Hồ sơ nghiệm thu</div>
-          </article>
+          <a class="credit-row" href="thanh-vien/tran-quang-huy.html">
+            <span class="credit-badge" aria-hidden="true">QH</span>
+            <span class="credit-body">
+              <span class="credit-head">
+                <strong class="credit-name">Trần Quang Huy</strong>
+                <span class="credit-mssv">MSSV 26127187</span>
+              </span>
+              <span class="credit-role">Đạo diễn &amp; Kỹ thuật Video/Audio</span>
+              <span class="credit-note">“Khung hình đẹp nhất là khung hình chạm được cảm xúc người xem.”</span>
+              <span class="credit-action">Mở hồ sơ thành viên →</span>
+            </span>
+          </a>
+
+          <a class="credit-row" href="thanh-vien/nguyen-gia-huy.html">
+            <span class="credit-badge" aria-hidden="true">GH</span>
+            <span class="credit-body">
+              <span class="credit-head">
+                <strong class="credit-name">Nguyễn Gia Huy</strong>
+                <span class="credit-mssv">MSSV 26127175</span>
+              </span>
+              <span class="credit-role">Thiết kế Website &amp; Poster</span>
+              <span class="credit-note">“Thiết kế tốt là khi người xem cảm nhận được thông điệp trước cả khi đọc.”</span>
+              <span class="credit-action">Mở hồ sơ thành viên →</span>
+            </span>
+          </a>
+
+          <a class="credit-row" href="thanh-vien/huynh-gia-duy.html">
+            <span class="credit-badge" aria-hidden="true">GD</span>
+            <span class="credit-body">
+              <span class="credit-head">
+                <strong class="credit-name">Huỳnh Gia Duy</strong>
+                <span class="credit-mssv">MSSV 26127100</span>
+              </span>
+              <span class="credit-role">Biên kịch chính &amp; Nội dung</span>
+              <span class="credit-note">“Câu chuyện hay nhất luôn bắt đầu bằng việc lắng nghe người khác.”</span>
+              <span class="credit-action">Mở hồ sơ thành viên →</span>
+            </span>
+          </a>
+
+          <a class="credit-row" href="thanh-vien/le-vinh-phuc.html">
+            <span class="credit-badge" aria-hidden="true">VP</span>
+            <span class="credit-body">
+              <span class="credit-head">
+                <strong class="credit-name">Lê Vĩnh Phúc</strong>
+                <span class="credit-mssv">MSSV 26127367</span>
+              </span>
+              <span class="credit-role">Hậu cần &amp; Kiểm thử</span>
+              <span class="credit-note">“Chuẩn bị chu đáo hôm nay là sự tự tin trước ống kính ngày mai.”</span>
+              <span class="credit-action">Mở hồ sơ thành viên →</span>
+            </span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- Thư viện ảnh Khoảnh Khắc Hợp Tác & Hậu Trường -->
-    <section id="khoanh-khac" class="section section--tint">
+    <!-- Section 4: Hậu trường so le & Video 17s -->
+    <section class="sec sec--surface">
       <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow section-eyebrow--coral">Thư viện tư liệu</span>
-          <h2>Khoảnh Khắc Hợp Tác &amp; Hậu Trường</h2>
-          <p class="section-lead">
-            Lưu giữ dấu ấn đồng hành của 6 thành viên từ buổi họp đầu tiên đến phim trường thực tế. Nhấp vào từng khung hình để xem mô tả chi tiết và quy chuẩn thay ảnh thật.
-          </p>
+        <div class="sec-head">
+          <h2>Khoảnh khắc ngoài khung hình: họp bàn, thử thoại và những cú quay hỏng</h2>
+          <p>Những buổi thử micro tại bàn học và tiếng cười sau các lần vấp thoại — nơi nguyên tắc không cắt lời nhau được rèn trực tiếp.</p>
         </div>
 
-        <div class="gallery-grid">
-          <figure class="gallery-card">
-            <button
-              class="gallery-card__trigger"
-              type="button"
-              data-gallery-item
-              data-badge="Tuần 1 • Khởi động"
-              data-title="Buổi họp Khởi động &amp; Ký kết Hợp đồng Nhóm"
-              data-meta="TP. Hồ Chí Minh • 17/10/2026 • Cả 6 thành viên"
-              data-desc="Phiên họp đầu tiên thống nhất 100% các nguyên tắc làm việc, kế hoạch giao tiếp và cùng ký tên vào Hợp đồng thành lập nhóm LISTENING LAB."
-            >
-              <div class="gallery-placeholder">
-                <span class="gallery-placeholder__badge">Khung ảnh 01</span>
-                <svg class="gallery-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                  <rect x="3" y="5" width="18" height="14" rx="2"/>
-                  <circle cx="8.5" cy="10.5" r="1.5"/>
-                  <path d="M21 16l-5-5-4 4-3-3-6 6"/>
-                </svg>
-                <span class="gallery-placeholder__hint">Ảnh họp Khởi động &amp; Ký hợp đồng</span>
-                <span class="gallery-placeholder__ratio">Tỉ lệ khuyến nghị 16:10 • Chụp màn hình / Offline</span>
-              </div>
-              <figcaption class="gallery-card__caption">
-                <span class="gallery-card__title">Ký kết Hợp đồng thành lập nhóm</span>
-                <span class="gallery-card__meta">Tuần 1 • 17/10/2026</span>
+        <div class="stagger-gallery">
+          <figure class="gallery-figure stagger-item--hero">
+            <button class="gallery-trigger" type="button" data-gallery-card data-title="Mở máy họp nhóm trên sân trường" data-img="assets/images/gallery/hau-truong-1.jpg" data-desc="Những phút chuẩn bị micro cài áo và điều phối kịch bản tại bàn họp của Nhóm 06.">
+              <img class="gallery-img" src="assets/images/gallery/hau-truong-1.jpg" alt="Các thành viên Nhóm 06 ngồi bàn thảo luận với laptop và sổ tay" width="1280" height="720" loading="lazy">
+              <figcaption class="gallery-cap">
+                <strong>Mở máy họp nhóm</strong>
+                <span>Chuẩn bị micro thu âm, laptop và rà soát lời thoại phân cảnh đầu tiên.</span>
               </figcaption>
             </button>
           </figure>
 
-          <figure class="gallery-card">
-            <button
-              class="gallery-card__trigger"
-              type="button"
-              data-gallery-item
-              data-badge="Tuần 2 • Brainstorming"
-              data-title="Phiên Brainstorming Sơ đồ tư duy (xMind)"
-              data-meta="Họp Online 20:00 Thứ Bảy • Thực hành Lắng nghe mở"
-              data-desc="Các thành viên chia sẻ câu chuyện thật từng trải qua về tâm thế lắng nghe định kiến để chắt lọc thông điệp cốt lõi cho kịch bản phim."
-            >
-              <div class="gallery-placeholder">
-                <span class="gallery-placeholder__badge">Khung ảnh 02</span>
-                <svg class="gallery-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                  <rect x="3" y="5" width="18" height="14" rx="2"/>
-                  <circle cx="8.5" cy="10.5" r="1.5"/>
-                  <path d="M21 16l-5-5-4 4-3-3-6 6"/>
-                </svg>
-                <span class="gallery-placeholder__hint">Ảnh họp Brainstorming &amp; Sơ đồ tư duy</span>
-                <span class="gallery-placeholder__ratio">Tỉ lệ khuyến nghị 16:10 • Google Meet / xMind</span>
-              </div>
-              <figcaption class="gallery-card__caption">
-                <span class="gallery-card__title">Phiên Brainstorming &amp; Lắng nghe mở</span>
-                <span class="gallery-card__meta">Tuần 2 • Khai phá đề tài</span>
+          <figure class="gallery-figure stagger-item--side">
+            <button class="gallery-trigger" type="button" data-gallery-card data-title="Thảo luận kịch bản &amp; phân cảnh" data-img="assets/images/gallery/hau-truong-2.jpg" data-desc="Cả nhóm cùng đọc lại phân cảnh và thống nhất nhịp diễn tự nhiên trước khi bấm máy.">
+              <img class="gallery-img" src="assets/images/gallery/hau-truong-2.jpg" alt="Ba thành viên đọc kịch bản và trao đổi trước máy quay" width="1280" height="720" loading="lazy">
+              <figcaption class="gallery-cap">
+                <strong>Thảo luận kịch bản</strong>
+                <span>Đọc thoại trực tiếp và tinh chỉnh lời thoại cho phim ngắn “Chiến Thần Đọc Vị”.</span>
               </figcaption>
             </button>
           </figure>
 
-          <figure class="gallery-card">
-            <button
-              class="gallery-card__trigger"
-              type="button"
-              data-gallery-item
-              data-badge="Tuần 3 • Thư viện"
-              data-title="Buổi họp Offline &amp; Đọc thoại tại Thư viện"
-              data-meta="Thư viện Trường ĐH KHTN • Chuẩn bị tiền kỳ"
-              data-desc="Biên kịch Huỳnh Gia Duy cùng Đạo diễn Trần Quang Huy và các diễn viên tập đọc thoại (Read-through), điều chỉnh nhịp cảm xúc tự nhiên."
-            >
-              <div class="gallery-placeholder">
-                <span class="gallery-placeholder__badge">Khung ảnh 03</span>
-                <svg class="gallery-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                  <rect x="3" y="5" width="18" height="14" rx="2"/>
-                  <circle cx="8.5" cy="10.5" r="1.5"/>
-                  <path d="M21 16l-5-5-4 4-3-3-6 6"/>
-                </svg>
-                <span class="gallery-placeholder__hint">Ảnh họp Offline &amp; Read-through Thư viện</span>
-                <span class="gallery-placeholder__ratio">Tỉ lệ khuyến nghị 16:10 • Bối cảnh thư viện</span>
-              </div>
-              <figcaption class="gallery-card__caption">
-                <span class="gallery-card__title">Tập diễn &amp; đọc thoại tại thư viện</span>
-                <span class="gallery-card__meta">Tuần 3 • Tiền kỳ phim ngắn</span>
+          <figure class="gallery-figure stagger-item--third">
+            <button class="gallery-trigger" type="button" data-gallery-card data-title="Lắng nghe &amp; ghi chép ý kiến" data-img="assets/images/gallery/hau-truong-5.jpg" data-desc="Thực hành lắng nghe không ngắt lời khi cùng xây dựng tình huống cho nhân vật.">
+              <img class="gallery-img" src="assets/images/gallery/hau-truong-5.jpg" alt="Nhóm trưởng trình bày và các thành viên lắng nghe ghi chú" width="1280" height="720" loading="lazy">
+              <figcaption class="gallery-cap">
+                <strong>Lắng nghe &amp; ghi chép</strong>
+                <span>Thống nhất góc nhìn đa chiều trước khi triển khai cảnh quay chính.</span>
               </figcaption>
             </button>
           </figure>
 
-          <figure class="gallery-card">
-            <button
-              class="gallery-card__trigger"
-              type="button"
-              data-gallery-item
-              data-badge="Tuần 4 • Phim trường"
-              data-title="Hậu trường quay phim thực địa (Cảnh nội &amp; ngoại)"
-              data-meta="2 ngày ghi hình • Cả 6 thành viên tham gia hỗ trợ"
-              data-desc="Ghi lại khoảnh khắc phối hợp nhịp nhàng giữa đạo diễn, diễn viên và hậu cần khi xử lý các phát sinh ánh sáng, âm thanh tại bối cảnh thật."
-            >
-              <div class="gallery-placeholder">
-                <span class="gallery-placeholder__badge">Khung ảnh 04</span>
-                <svg class="gallery-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                  <rect x="3" y="5" width="18" height="14" rx="2"/>
-                  <circle cx="8.5" cy="10.5" r="1.5"/>
-                  <path d="M21 16l-5-5-4 4-3-3-6 6"/>
-                </svg>
-                <span class="gallery-placeholder__hint">Ảnh hậu trường bấm máy quay phim</span>
-                <span class="gallery-placeholder__ratio">Tỉ lệ khuyến nghị 16:10 • Behind-the-scenes</span>
-              </div>
-              <figcaption class="gallery-card__caption">
-                <span class="gallery-card__title">Hậu trường quay “Mở Lòng Để Lắng Nghe”</span>
-                <span class="gallery-card__meta">Tuần 4 • Thực địa sản xuất</span>
+          <figure class="gallery-figure stagger-item--third">
+            <button class="gallery-trigger" type="button" data-gallery-card data-title="Bối cảnh hậu trường quay phim" data-img="assets/images/gallery/hau-truong-3.jpg" data-desc="Khoảnh khắc tương tác thực tế giữa các thành viên ngay tại hành lang trường.">
+              <img class="gallery-img" src="assets/images/gallery/hau-truong-3.jpg" alt="Các thành viên tương tác diễn xuất trong cảnh quay tại hành lang" width="1280" height="720" loading="lazy">
+              <figcaption class="gallery-cap">
+                <strong>Hậu trường bấm máy</strong>
+                <span>Những cảnh quay đầu tiên của “Chiến Thần Đọc Vị” ngay tại trường.</span>
               </figcaption>
             </button>
           </figure>
 
-          <figure class="gallery-card">
-            <button
-              class="gallery-card__trigger"
-              type="button"
-              data-gallery-item
-              data-badge="Tuần 5–6 • Hậu kỳ"
-              data-title="Chiếu thử nội bộ &amp; Hoàn thiện âm thanh"
-              data-meta="Dựng bản nháp v1 • Chỉnh màu, thu âm &amp; phụ đề"
-              data-desc="Cả nhóm cùng xem bản dựng đầu tiên, đóng góp ý kiến xây dựng để chỉnh sửa nhịp phim, lồng tiếng và đồng bộ phụ đề tiếng Việt trên Aegisub."
-            >
-              <div class="gallery-placeholder">
-                <span class="gallery-placeholder__badge">Khung ảnh 05</span>
-                <svg class="gallery-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                  <rect x="3" y="5" width="18" height="14" rx="2"/>
-                  <circle cx="8.5" cy="10.5" r="1.5"/>
-                  <path d="M21 16l-5-5-4 4-3-3-6 6"/>
-                </svg>
-                <span class="gallery-placeholder__hint">Ảnh chiếu thử nội bộ &amp; dựng phim</span>
-                <span class="gallery-placeholder__ratio">Tỉ lệ khuyến nghị 16:10 • Premiere / Audacity</span>
-              </div>
-              <figcaption class="gallery-card__caption">
-                <span class="gallery-card__title">Chiếu thử nội bộ &amp; dựng hậu kỳ</span>
-                <span class="gallery-card__meta">Tuần 5–6 • Hoàn thiện video</span>
+          <figure class="gallery-figure stagger-item--poster">
+            <button class="gallery-trigger" type="button" data-gallery-card data-title="Tiếng cười sau những lần quay hỏng" data-img="assets/images/gallery/hau-truong-6.jpg" data-desc="Khoảnh khắc cả nhóm bật cười thoải mái sau một cú máy ngẫu hứng — năng lượng tích cực gắn kết cả đội.">
+              <img class="gallery-img" src="assets/images/gallery/hau-truong-6.jpg" alt="Cả nhóm cười rạng rỡ trong giờ nghỉ quay hậu trường" width="1280" height="720" loading="lazy">
+              <figcaption class="gallery-cap">
+                <strong>Giờ nghỉ hậu trường</strong>
+                <span>Khoảnh khắc bật cười sau những lần quay hỏng ở hành lang.</span>
               </figcaption>
             </button>
           </figure>
+        </div>
 
-          <figure class="gallery-card">
-            <button
-              class="gallery-card__trigger"
-              type="button"
-              data-gallery-item
-              data-badge="Tuần 8–9 • Tổng duyệt"
-              data-title="Kiểm thử Website, Poster &amp; Đánh giá chéo"
-              data-meta="Thư viện &amp; Họp tổng duyệt • Hoàn tất 5 sản phẩm"
-              data-desc="Rà soát chất lượng Website, Poster, Cuốn báo cáo 15 mục và thực hiện đánh giá chéo công khai, minh bạch theo thang điểm 0–10."
-            >
-              <div class="gallery-placeholder">
-                <span class="gallery-placeholder__badge">Khung ảnh 06</span>
-                <svg class="gallery-placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                  <rect x="3" y="5" width="18" height="14" rx="2"/>
-                  <circle cx="8.5" cy="10.5" r="1.5"/>
-                  <path d="M21 16l-5-5-4 4-3-3-6 6"/>
-                </svg>
-                <span class="gallery-placeholder__hint">Ảnh tổng duyệt toàn bộ 5 hạng mục</span>
-                <span class="gallery-placeholder__ratio">Tỉ lệ khuyến nghị 16:10 • Chụp kỷ niệm nhóm</span>
-              </div>
-              <figcaption class="gallery-card__caption">
-                <span class="gallery-card__title">Tổng duyệt Website, Poster &amp; Báo cáo</span>
-                <span class="gallery-card__meta">Tuần 8–9 • Nghiệm thu sản phẩm</span>
-              </figcaption>
-            </button>
-          </figure>
+        <article class="bts-stage">
+          <div class="row-between">
+            <div class="stack-xs">
+              <h3>Clip hậu trường quay phim tại trường (17 giây)</h3>
+              <p>Ghi lại cảnh thử micro, căn góc máy và không khí bàn bạc trước khi bấm máy.</p>
+            </div>
+            <a class="btn btn--ghost-dark btn--sm" href="san-pham.html#hau-truong">Mở trong trang Sản phẩm</a>
+          </div>
+          <video class="bts-video" controls loading="lazy" preload="metadata" poster="assets/images/gallery/hau-truong-6.jpg" width="1280" height="720">
+            <source src="assets/media/hau-truong.mp4" type="video/mp4">
+            Trình duyệt của bạn không hỗ trợ phát video HTML5.
+          </video>
+        </article>
+      </div>
+    </section>
+
+    <!-- Closing Strip -->
+    <section class="sec">
+      <div class="container">
+        <div class="closing-strip">
+          <div class="closing-strip__copy">
+            <h2>Xem nguyên tắc vận hành và bộ nhận diện của nhóm</h2>
+            <p>Toàn văn hợp đồng ký ngày 17/10/2026, quy tắc ứng xử 6 thành viên và hệ thống dấu ấn thị giác được lưu công khai cho việc kiểm tra đồ án.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="quy-che.html">Đọc quy chế nhóm</a>
+            <a class="btn btn--card" href="thuong-hieu.html">Xem bộ nhận diện</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Hộp thoại xem chi tiết khung ảnh thư viện -->
   <dialog id="gallery-dialog" class="modal" closedby="any" aria-labelledby="gallery-dialog-title">
-    <div class="modal__header">
-      <h2 id="gallery-dialog-title" class="modal__title">Chi tiết khoảnh khắc</h2>
+    <div class="modal-head">
+      <h3 id="gallery-dialog-title">Chi tiết ảnh</h3>
       <form method="dialog">
-        <button class="modal__close" type="submit" autofocus>Đóng</button>
+        <button class="btn btn--card btn--sm" type="submit" autofocus>Đóng</button>
       </form>
     </div>
-    <div class="modal__body">
-      <div id="gallery-dialog-stage" class="gallery-placeholder gallery-dialog-stage">
-        Khung ảnh chờ thay thế
-      </div>
-      <p id="gallery-dialog-meta" class="gallery-dialog-meta"></p>
+    <div class="modal-body stack-sm">
+      <img id="gallery-dialog-img" class="gallery-dialog-img" src="assets/images/gallery/hau-truong-6.jpg" alt="Ảnh hậu trường nhóm 06" width="1280" height="720">
       <p id="gallery-dialog-desc"></p>
     </div>
   </dialog>
@@ -446,45 +443,60 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div>
-          <p class="footer-brand__title">LISTENING LAB – Nhóm 06</p>
-          <p class="footer-brand__meta">
-            Đồ án Kỹ năng mềm 2026 – 2027<br>
-            Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM (HCMUS)
+        <div class="stack-sm">
+          <div class="brand-link" style="min-block-size: auto;">
+            <svg class="brand-mark" viewBox="0 0 1024 1024" fill="none" aria-hidden="true">
+              <path d="M248 8H776C930 8 1016 94 1016 248V776C1016 930 930 1016 776 1016H248C94 1016 8 930 8 776V248C8 94 94 8 248 8Z" fill="#1E293B" stroke="#334155" stroke-width="16"/>
+              <path d="M746 122.5H235A112.5 112.5 0 0 0 122.5 235V645A112.5 112.5 0 0 0 235 757.5H296L256 900L428 757.5H789A112.5 112.5 0 0 0 901.5 645V338" stroke="#0D9488" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M327 514A21 21 0 0 1 306 493C307 355 415 248 560 248C660 248 728 298 738 352C740 364 734 373 722 382C692 406 655 460 618 530L574 560C582 475 628 395 688 348C676 312 618 293 560 293C438 293 350 380 348 493A21 21 0 0 1 327 514Z" fill="#F97316"/>
+              <line x1="460" y1="532" x2="460" y2="604" stroke="#F97316" stroke-width="24" stroke-linecap="round"/>
+              <line x1="506" y1="491" x2="506" y2="645" stroke="#F97316" stroke-width="24" stroke-linecap="round"/>
+              <line x1="552.5" y1="532" x2="552.5" y2="604" stroke="#F97316" stroke-width="24" stroke-linecap="round"/>
+              <ellipse cx="327.5" cy="563" rx="71.25" ry="101.75" stroke="#FFFFFF" stroke-width="50.5"/>
+              <circle cx="680.5" cy="583" r="86.5" stroke="#FFFFFF" stroke-width="50.5"/>
+            </svg>
+            <div class="stack-xs">
+              <strong class="text-ink" style="font-family: var(--font-heading); font-weight: 700;">Listening Lab – Nhóm 06</strong>
+              <span class="text-sm text-ink-muted">Đồ án Kỹ năng mềm 2026–2027</span>
+            </div>
+          </div>
+          <p class="footer-slogan">
+            <span lang="en">“Listen with an Open Mind, Connect with a Pure Heart”</span>
           </p>
-          <p class="footer-brand__slogan">
-            <span lang="en">“Listen with an Open Mind, Connect with a Pure Heart”</span><br>
-            Lắng nghe bằng tâm trí rộng mở, kết nối bằng trái tim chân thành
-          </p>
+          <p class="text-sm text-ink-muted">Lắng nghe bằng tâm trí rộng mở, kết nối bằng trái tim chân thành</p>
         </div>
 
-        <div>
-          <p class="footer-heading">Khám phá nhanh</p>
+        <div class="stack-sm">
+          <h3 class="footer-heading">Điều hướng nhanh</h3>
           <ul class="footer-links">
-            <li><a href="index.html">Trang chủ &amp; Tổng quan</a></li>
-            <li><a href="thanh-vien.html">Thành viên nhóm (6 người)</a></li>
-            <li><a href="hop-dong.html">Hợp đồng, Quy tắc &amp; Giao tiếp</a></li>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="thanh-vien.html">Thành viên</a></li>
+            <li><a href="quy-che.html">Quy chế nhóm</a></li>
+            <li><a href="thuong-hieu.html">Thương hiệu</a></li>
+            <li><a href="san-pham.html">Sản phẩm</a></li>
           </ul>
         </div>
 
-        <div>
-          <p class="footer-heading">Tài nguyên &amp; Sản phẩm</p>
-          <ul class="footer-links">
-            <li><a href="nhan-dien.html">Nhận diện – Logo &amp; Thẻ đeo</a></li>
-            <li><a href="san-pham.html">Phim ngắn, Poster &amp; Báo cáo</a></li>
-            <li><a href="hop-dong.html#danh-gia-cheo">Tiêu chí đánh giá chéo</a></li>
-          </ul>
+        <div class="stack-sm">
+          <h3 class="footer-heading">Môn học</h3>
+          <p class="text-sm text-ink-muted">
+            Đồ án Kỹ năng mềm 2026–2027<br>
+            Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM
+          </p>
+          <p class="text-sm text-ink-muted">
+            <span class="text-ink">Đề tài:</span> <span lang="en">Already-Always-Listening</span>
+          </p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 LISTENING LAB (Nhóm 06) – Đồ án môn Kỹ năng mềm, ĐHQG-HCM.</p>
-        <p>Đề tài: <span lang="en">Already-Always-Listening</span></p>
+        <span>© 2026 Listening Lab · Nhóm 06</span>
+        <span>Đồ án môn Kỹ năng mềm · Thiết kế bởi Nhóm 06</span>
       </div>
     </div>
   </footer>
 
   <div id="toast-live" class="toast-live" role="status" aria-live="polite"></div>
-  <script src="scripts/main.js" defer></script>
+  <script src="scripts/app.js" defer></script>
 </body>
 </html>
